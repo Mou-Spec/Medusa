@@ -103,7 +103,7 @@ smbclient -L //192.168.56.101 -U msfadmin%msfadmin
 
 http://<IP>/dvwa
 
-```bash
+```
 medusa -h 192.168.56.101 -U users.txt -P passwords.txt -M http \
   -m PAGE: '/dvwa/login.php' \
   -m FORM: 'username=^USER^&password=^PASS^&Login=Login' \
