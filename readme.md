@@ -111,7 +111,9 @@ medusa -h 192.168.56.101 -U users.txt -P passwords.txt -M http \
 ```
 
 -m PAGE: '/dvwa/login.php'	É o Caminho (path) do formulário de login no servidor
+
 -m FORM: 'username=^USER^&password=^PASS^&Login=Login'	São os Dados do formulário (método POST implícito). Os placeholders ^USER^ e ^PASS^ são substituídos dinamicamente pelo Medusa. &Login=Login corresponde ao botão de submit
+
 -m 'FAIL = Login failed'	String de falha: o Medusa considera um acerto quando essa string não aparece na resposta
 
 
