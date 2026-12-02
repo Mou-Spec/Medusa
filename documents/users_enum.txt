@@ -1,0 +1,9 @@
+administrator
+guest
+krbtgt
+domain admins
+root
+bin
+msfadmin
+none
+
